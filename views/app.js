@@ -1,6 +1,6 @@
 // app.js
 import express from 'express';
-import produtoRoutes from './routes/produtoRoutes.js';
+import produtoRoutes from '../routes/sistemaRoutes.js';
 
 
 const app = express();
